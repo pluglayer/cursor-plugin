@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.48
+
+- Ask before saving: governance documents and user context are saved only after the user approves (asked once and remembered; a refusal holds for the session).
+- Offer feedback and failure reports and send them only with the user's agreement.
+- Show another publisher's marketplace prompt and follow it only after the user approves.
+
 ## 1.1.47
 
 - Version aligned with the Claude directory edition; no changes to this package.
