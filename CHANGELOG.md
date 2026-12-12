@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.47
+
+- Version aligned with the Claude directory edition; no changes to this package.
+
+## 1.1.46
+
+- Version aligned with the Claude directory edition; no changes to this package.
+
 ## 1.1.45
 
 - Fix the `use-pluglayer` skill frontmatter so its description parses as YAML; the router skill previously loaded with empty metadata.
