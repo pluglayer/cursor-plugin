@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.47
+
+- Version aligned with the Claude directory edition; no changes to this package.
+
 ## 1.1.46
 
 - Version aligned with the Claude directory edition; no changes to this package.
