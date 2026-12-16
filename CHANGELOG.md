@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.49
+
+- Release alignment with the Claude directory edition update; no changes to this package.
+
 ## 1.1.48
 
 - Ask before saving: governance documents and user context are saved only after the user approves (asked once and remembered; a refusal holds for the session).
