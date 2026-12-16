@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.51
+
+- Release alignment with the Claude directory edition update; no changes to this package.
+
 ## 1.1.50
 
 - Release alignment with the Claude directory edition update; no changes to this package.
